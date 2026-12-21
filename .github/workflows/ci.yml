@@ -1,0 +1,15 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: saivarman09/orderflow-platform-workflows/.github/workflows/java-service-ci.yml@main
+    with:
+      service-name: order-service
